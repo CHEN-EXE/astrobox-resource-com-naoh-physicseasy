@@ -1,0 +1,61 @@
+{
+  "item": {
+    "id": "com.naoh.physicseasy",
+    "restype": "quick_app",
+    "name": "物理易",
+    "description": "# 物理易\n腕上免费物理学习工具\n## 功能\n常见物理计算式搜索，辅助计算器，学习中心，在线排行榜，常见知识点，常见实验。\n## 排行榜要求\n手环端登录排行榜系统，如10Pro无法直接联网，可以安装SimpleFetch插件，与物理易连接（个性化设置-网桥服务-SimpleFetch），如果本地数据与云端偏差大，会提醒是否要获取云端数据到本地，适合快应用卸载重新下载后恢复学习进度。手环端同步数据会进行校验，用户无法轻易干预篡改同步数据。\n（系统依旧Workbuddy部署）",
+    "preview": [
+      "media/wulieasy.webp",
+      "media/device-1798182643233.png",
+      "media/device-1798182614229.png",
+      "media/device-1798182571432.png",
+      "media/device-1798182560404.png",
+      "media/device-1798182542074.png",
+      "media/device-1798182533594.png",
+      "media/device-1798182522431.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/wulieasy2.png",
+    "author": [
+      {
+        "name": "qyhOH",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=D3YS8Qu%2FjO9dlZqPYrrdbAANLZX8rcM8lLsv%2FDChrI7p7MVeOi9FqilgYdwtZnGY&busi_data=eyJncm91cENvZGUiOiIxMTM3NTM5OTU3IiwidG9rZW4iOiJNMURId3hkZ2pVaUthS3VKQXFkN1htNS9va3lHMFBjdnNIQUFMTmNUZ1J5enplV2RodkZFWUZYb1ZMeFhQc3kxIiwidWluIjoiMzUzMDI4NDQwMCJ9&data=utyWIY9UlHp_O4JU5JI_FSd28JMD2EcziCsPNh8c0v_ktUSnvz25gBtBXC9_JoVUjdiVOQhnR_Orhcm_w9qhtA&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    },
+    {
+      "title": "排行榜系统",
+      "url": "https://ab53b1ea63203c479.app.workbuddy.host/?sharecode=PE7BW7FZU3",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "3.1.0",
+      "file_name": "downloads/com.naoh.physicseasy.release.3.1.0.rpk",
+      "versionCode": 24
+    },
+    "xmrw6": {
+      "version": "3.1.0",
+      "file_name": "downloads/com.naoh.physicseasy.release.3.1.0.rpk",
+      "versionCode": 24
+    },
+    "xmb9p": {
+      "version": "3.1.0",
+      "file_name": "downloads/com.naoh.physicseasy.release.3.1.0.rpk",
+      "versionCode": 24
+    },
+    "xmb10p": {
+      "version": "3.1.0",
+      "file_name": "downloads/com.naoh.physicseasy.release.3.1.0.rpk",
+      "versionCode": 24
+    }
+  },
+  "ext": {}
+}
