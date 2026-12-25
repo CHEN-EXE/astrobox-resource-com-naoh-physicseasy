@@ -57,5 +57,14 @@
       "versionCode": 24
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "SimpleFetch"
+        }
+      ]
+    }
+  }
 }
